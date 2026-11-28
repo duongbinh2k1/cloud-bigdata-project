@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+.venv/
+
+# Build
+java/build/
+
+# Terraform
+infra/terraform/.terraform/
+infra/terraform/*.tfstate
+infra/terraform/*.tfstate.*
+infra/ansible/inventory.ini
+infra/ansible/workers
+
+# old test results
+results/dev/
+results/aws-test/
+analysis/figures/dev/
+analysis/figures/aws-test/
+
+.DS_Store
+
+bench/.samples/
+
+# raw sar data is in results/sar.tar.gz
+results/sar/
+
+# log of make run (not needed)
+results/run.log
